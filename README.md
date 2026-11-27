@@ -1,3 +1,1 @@
-"# FantasyMapGenerator" 
-# FantasyMapGenerator
 # FantasyMapGenerator
